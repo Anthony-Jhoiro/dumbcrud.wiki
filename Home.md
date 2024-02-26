@@ -11,7 +11,7 @@ In your `pom.xml`, in the dependency section add:
 <dependency>
             <groupId>fr.anthonyquere</groupId>
             <artifactId>dumbcrud</artifactId>
-            <version>1.0-SNAPSHOT</version>
+            <version>1.0.0</version>
 </dependency>
 ```
 
